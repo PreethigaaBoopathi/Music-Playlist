@@ -1,0 +1,65 @@
+body {
+    background-color: #100f0f;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* hide radio buttons */
+input {
+    display: none;
+}
+
+.player {
+    width: 300px;
+    background: rgba(21, 245, 25, 0.608);
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.slides {
+    display: flex;
+    width: 300%;
+    transition: 0.5s;
+}
+
+.slide {
+    width: 100%;
+    padding: 20px;
+}
+
+.slide img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+#song1:checked ~ .player .slides {
+    margin-left: 0%;
+}
+
+#song2:checked ~ .player .slides {
+    margin-left: -100%;
+}
+
+#song3:checked ~ .player .slides {
+    margin-left: -200%;
+}
+
+.controls {
+    padding: 10px;
+}
+
+.controls label {
+    margin: 5px;
+    padding: 5px 10px;
+    background: rgba(115, 127, 108, 0.122);
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
